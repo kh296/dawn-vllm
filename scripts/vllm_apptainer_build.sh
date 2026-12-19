@@ -49,6 +49,7 @@ VERSION="latest"
 if [[ "$(hostname)" == "pvc-s"* || "$(hostname)" == "login-s"* ]]; then
     SYSTEM="Dawn"
     IDENTIFIER="intel/${PROJECT_NAME_LC}:${VERSION}"
+    VERSION="v0.34.0"
     IDENTIFIER="vllm/vllm-openai-xpu:${VERSION}"
 elif [[ "$(hostname)" == *"pl1"* ]]; then
     SYSTEM="aac6"
